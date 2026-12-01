@@ -78,6 +78,7 @@ const resumeInfo = {
       grade:  null,
       duration: { from: 2026, to: 2026 },
       ongoing: false,
+      link: "https://www.skills.google/public_profiles/e9cdc85c-e238-4810-9a8b-cefbe6608598",
       description:
         "<p>Principes fondamentaux de l'IA générative, grands modèles de langage (LLM) et outils Google pour le développement d'applications d'IA.</p>",
     },
@@ -196,7 +197,8 @@ const resumeInfo = {
     { id: "uml",            name: "UML", level: 65 },
     { id: "linux",          name: "Linux / SSH / cPanel", level: 72 },
     { id: "python",         name: "Python", level: 45 },
-    { id: "java",           name: "Java", level: 45 },
+    { id: "java",           name: "Java", level: 58 },
+    { id: "spring",         name: "Spring Boot / Security", level: 60 },
     { id: "genai",          name: "IA Générative / Google Cloud", level: 55 },
   ],
 
@@ -377,6 +379,17 @@ const projects = [
       "Système de gestion des données de la filière karité visant à améliorer la production, la qualité des produits dérivés et la gouvernance de la chaîne de valeur.",
 
   },
+  {
+    id: "sodefa",
+    title: "SoDeFA - Société de Développement des Fermes Avicoles du Bénin (ERP ECOHADA+)",
+    category: "Entreprise",
+    type: "enterprise",
+    imgSrc: "assets/images/sodefa_dashboard.png",
+    previewImages: ["assets/images/sodefa_dashboard.png", "assets/images/sodefa_login.png"],
+    tags: ["Symfony", "PHP", "MySQL", "JavaScript", "ERP"],
+    description:
+      "Développement de modules pour l'ERP ECOHADA+ de la Société de Développement des Fermes Avicoles du Bénin (SoDeFA S.A.) : facturation normalisée DGI, achats et approvisionnements, complétant les modules de gestion intégrée (administration, comptabilité générale, comptabilité analytique de gestion, comptabilité matières, RH et paie, suivi budgétaire, gestion des marchés publics et gestion des documents).",
+  },
   // ── Personnels ─────────────────────────────────────────────
   {
     id: "locatia",
@@ -457,6 +470,58 @@ const projects = [
     ],
     description:
       "Système web de centralisation et de suivi des courriers entrants/sortants destiné à optimiser les flux administratifs des institutions publiques. Authentification sécurisée, contrôle d'accès strict et gestion fine des rôles (EasyAdmin / Doctrine ORM), tableau de bord analytique avec graphiques en temps réel (Chart.js et requêtes AJAX).",
+  },
+
+  {
+    id: "fincore",
+    title: "FinCore - API Core Banking & Mobile Money",
+    category: "Personnel",
+    type: "personal",
+    imgSrc: "assets/images/fincore_swagger.png",
+    previewImages: [
+      "assets/images/fincore_swagger.png",
+      "assets/images/fincore_endpoints.png",
+    ],
+    githubUrl: getRepo("FinCore-API"),
+    tags: [
+      "Java 25",
+      "Spring Boot 4",
+      "Spring Security",
+      "PostgreSQL",
+      "JWT",
+      "Docker",
+      "JUnit 5"
+    ],
+    description:
+      "API REST de core banking et Mobile Money développée avec Java 25 et Spring Boot 4. Authentification JWT et rôles métier (client, caissier, admin, auditeur), grand livre en partie double, comptes multi-devises, détection AML, pattern Outbox pour la publication d'événements et génération de relevés PDF signés (SHA-256). Architecture modulaire (identity, customer, account, ledger, payment, compliance, notification, statement). Qualité : plus de 130 tests JUnit 5 et Testcontainers, migrations Flyway, spécification OpenAPI, conteneurs Docker et CI GitHub Actions.",
+  },
+
+  {
+    id: "mediconnect",
+    title: "MediConnect - Plateforme de Téléconsultation Médicale",
+    category: "Personnel",
+    type: "personal",
+    imgSrc: "assets/images/mediconnect_landing.png",
+    previewImages: [
+      "assets/images/mediconnect_landing.png",
+      "assets/images/mediconnect_register.png",
+      "assets/images/mediconnect_patient.png",
+      "assets/images/mediconnect_doctor.png",
+      "assets/images/mediconnect_pharmacy.png",
+      "assets/images/mediconnect_forgot.png",
+      "assets/images/mediconnect_newpass.png",
+      "assets/images/mediconnect_admin.png",
+    ],
+    tags: [
+      "Symfony 6.4",
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "Twilio",
+      "FedaPay"
+    ],
+    description:
+      "Plateforme de téléconsultation médicale développée avec Symfony 6.4 : comptes patient, médecin et administrateur, prise de rendez-vous et consultations vidéo (Jitsi), paiements en ligne (FedaPay, CinetPay, Stripe), notifications SMS (Twilio), dossiers patients et suivi des consultations. Qualité : plus de 200 tests automatisés (39 classes PHPUnit), déploiement Docker.",
   },
 
   // {
