@@ -358,6 +358,21 @@ document.addEventListener("DOMContentLoaded", function () {
         "nav.resume": "Résumé",
         "nav.projects": "Projets",
         "nav.contact": "Contact",
+        "nav.testimonials": "Témoignages",
+        "testimonials.intro":
+          "Collègues, collaborateurs, clients ou étudiants : partagez votre expérience de travail avec moi. Votre témoignage s'affichera immédiatement sur cette page.",
+        "testimonials.latest": "Les 5 derniers témoignages",
+        "testimonials.formTitle": "Laisser un témoignage",
+        "testimonials.emailNote":
+          "Votre e-mail reste privé : il sert uniquement à vous recontacter et n'est jamais affiché publiquement.",
+        "testimonials.firstname": "Prénom",
+        "testimonials.lastname": "Nom",
+        "testimonials.role": "Fonction / Rôle",
+        "testimonials.email": "E-mail (optionnel)",
+        "testimonials.text": "Votre témoignage…",
+        "testimonials.success": "✅ Merci ! Votre témoignage a été publié.",
+        "testimonials.error": "⚠️ Veuillez remplir votre prénom, nom, fonction et témoignage.",
+        "testimonials.submit": "Publier le témoignage",
         "filters.all": "Tout",
         "filters.enterprise": "Entreprise",
         "filters.personal": "Personnel",
@@ -374,6 +389,7 @@ document.addEventListener("DOMContentLoaded", function () {
         softSkills: "Qualités Personnelles",
         projects: "Projets",
         contact: "Contact",
+        testimonials: "Témoignages",
         quickContact: "Contactez-moi directement",
         formTitle: "Envoyez-moi un message",
       },
@@ -381,7 +397,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <p>Bonjour ! Je suis <strong>Noukpo Winceslas ADJIHANOU</strong>, développeur Full Stack PHP et Java (Spring Boot) spécialisé en Symfony et Laravel, basé à Abomey-Calavi, Cotonou (Bénin). Fort de 4 ans d'expérience professionnelle, je conçois, développe et maintiens des applications web et ERP métiers robustes pour des institutions publiques et privées.</p>
         <p>Titulaire d'une Licence Professionnelle en Systèmes Informatiques et Logiciels (IRGIB Africa University), je me suis spécialisé dans l'écosystème <strong>Symfony / Laravel / PHP</strong>. Chez <strong>COSIT Bénin</strong>, je contribue activement à la digitalisation de plusieurs ministères et organismes nationaux via des modules ERP variés : planification suivi & évaluation, gestion des marchés publics, ressources humaines, comptabilité générale, gestion de stock et facturation (normalisée DGI) - avec des API REST sécurisées et un déploiement Linux.</p>
         <p>En parallèle, je développe des projets personnels concrets : en <strong>Laravel 12</strong>, <strong>Locatia</strong> : plateforme multi-tenant de gestion locative (React 19, PostgreSQL, reçus PDF vérifiables par QR, signature électronique) destinée aux propriétaires de la diaspora et aux agences immobilières, et <strong>ExpenseFlow</strong> : application de gestion financière avec API REST Sanctum et permissions Spatie ; en <strong>Java 25 / Spring Boot 4</strong>, <strong>FinCore</strong> : API core banking (grand livre en partie double, JWT, multi-devises, conformité AML, 130+ tests JUnit 5) ; et en <strong>Symfony 6.4</strong>, <strong>MediConnect</strong> : plateforme de téléconsultation médicale (rendez-vous vidéo, paiements en ligne, notifications SMS, 200+ tests PHPUnit).</p>
-        <p>Au-delà du code, je suis <strong>maître de stage et mentor</strong> pour les étudiants des écoles INSPEI, IFRI, UCAO, Faucon que j'accompagne dans leurs projets de soutenance et de stage académique. Disponible <strong>immédiatement pour de nouvelles opportunités</strong>, en <strong>full-remote à l'international (GMT+1)</strong> ou sur site.</p>
+        <p>Au-delà du code, je suis <strong>maître de stage et mentor</strong> pour les étudiants des écoles INSPEI, UCAO, Faucon que j'accompagne dans leurs projets de soutenance et de stage académique. Disponible <strong>immédiatement pour de nouvelles opportunités</strong>, en <strong>full-remote à l'international (GMT+1)</strong> ou sur site.</p>
         <p>Je maîtrise le déploiement sur serveurs Linux (SSH, cPanel), la conception d'API REST sécurisées, et continue d'élargir mes compétences (Docker, IA générative, Google Cloud) pour rester un développeur moderne et efficace.</p>`,
       contact: {
         labels: ["E-mail", "Téléphone", "WhatsApp", "Localisation"],
@@ -421,6 +437,21 @@ document.addEventListener("DOMContentLoaded", function () {
         "nav.resume": "Resume",
         "nav.projects": "Projects",
         "nav.contact": "Contact",
+        "nav.testimonials": "Testimonials",
+        "testimonials.intro":
+          "Colleagues, collaborators, clients or students: share your experience working with me. Your testimonial will appear on this page immediately.",
+        "testimonials.latest": "The 5 latest testimonials",
+        "testimonials.formTitle": "Leave a testimonial",
+        "testimonials.emailNote":
+          "Your email stays private: it is only used to contact you and is never displayed publicly.",
+        "testimonials.firstname": "First name",
+        "testimonials.lastname": "Last name",
+        "testimonials.role": "Role / Position",
+        "testimonials.email": "Email (optional)",
+        "testimonials.text": "Your testimonial…",
+        "testimonials.success": "✅ Thank you! Your testimonial has been published.",
+        "testimonials.error": "⚠️ Please fill in your first name, last name, role and testimonial.",
+        "testimonials.submit": "Publish testimonial",
         "filters.all": "All",
         "filters.enterprise": "Enterprise",
         "filters.personal": "Personal",
@@ -437,6 +468,7 @@ document.addEventListener("DOMContentLoaded", function () {
         softSkills: "Personal Strengths",
         projects: "Projects",
         contact: "Contact",
+        testimonials: "Testimonials",
         quickContact: "Contact me directly",
         formTitle: "Send me a message",
       },
@@ -527,7 +559,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "Leadership", "Team management", "Availability", "Rigor",
         "Attention to detail", "Sense of responsibility", "Autonomy",
         "Team spirit", "International & multicultural environment",
-        "Professional ethics", "Adaptability",
+        "Professional ethics", "Honesty", "Adaptability",
       ],
       interests: {
         dev: { title: "Web Development", description: "Passionate about designing robust and high-performance web applications, from architecture definition to production deployment on Linux servers." },
@@ -728,6 +760,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (skillTitles[2]) skillTitles[2].textContent = sectionText.softSkills;
     setText(".portfolio .article-title", sectionText.projects);
     setText(".contact .article-title", sectionText.contact);
+    setText(".testimonials-page .article-title", sectionText.testimonials);
     splitTitleChars();
     setText(".contact-section-title", sectionText.quickContact);
     setText(".form-title", sectionText.formTitle);
@@ -751,10 +784,24 @@ document.addEventListener("DOMContentLoaded", function () {
     setText("#cf-success", c.success);
     setText("#cf-error", c.error);
     setText("#cf-btn-text", c.button);
+    [
+      ["tm-firstname", "testimonials.firstname"],
+      ["tm-lastname", "testimonials.lastname"],
+      ["tm-role", "testimonials.role"],
+      ["tm-email", "testimonials.email"],
+      ["tm-text", "testimonials.text"],
+    ].forEach(([id, key]) => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.placeholder = tr(key);
+        el.setAttribute("aria-label", tr(key));
+      }
+    });
     renderSidebarI18n();
     renderAboutI18n();
     renderResumeI18n();
     renderProjectsI18n();
+    if (window.winceRenderTestimonials) window.winceRenderTestimonials();
   };
 
   document.querySelectorAll("[data-lang-switch]").forEach((btn) => {

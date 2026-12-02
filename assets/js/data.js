@@ -212,7 +212,7 @@ const resumeInfo = {
     "Leadership", "Gestion d'équipe", "Disponibilité", "Rigueur",
     "Attention aux détails", "Sens des responsabilités", "Autonomie",
     "Esprit d'équipe", "Environnement international & multiculturel",
-    "Éthique professionnelle", "Capacité d'adaptation",
+    "Éthique professionnelle", "Honnêteté", "Capacité d'adaptation",
   ],
 };
 
@@ -392,6 +392,58 @@ const projects = [
   },
   // ── Personnels ─────────────────────────────────────────────
   {
+    id: "fincore",
+    title: "FinCore - API Core Banking & Mobile Money",
+    category: "Personnel",
+    type: "personal",
+    imgSrc: "assets/images/fincore_swagger.png",
+    previewImages: [
+      "assets/images/fincore_swagger.png",
+      "assets/images/fincore_endpoints.png",
+    ],
+    githubUrl: getRepo("FinCore-API"),
+    tags: [
+      "Java 25",
+      "Spring Boot 4",
+      "Spring Security",
+      "PostgreSQL",
+      "JWT",
+      "Docker",
+      "JUnit 5"
+    ],
+    description:
+      "API REST de core banking et Mobile Money développée avec Java 25 et Spring Boot 4. Authentification JWT et rôles métier (client, caissier, admin, auditeur), grand livre en partie double, comptes multi-devises, détection AML, pattern Outbox pour la publication d'événements et génération de relevés PDF signés (SHA-256). Architecture modulaire (identity, customer, account, ledger, payment, compliance, notification, statement). Qualité : plus de 130 tests JUnit 5 et Testcontainers, migrations Flyway, spécification OpenAPI, conteneurs Docker et CI GitHub Actions.",
+  },
+
+  {
+    id: "mediconnect",
+    title: "MediConnect - Plateforme de Téléconsultation Médicale",
+    category: "Personnel",
+    type: "personal",
+    imgSrc: "assets/images/mediconnect_landing.png",
+    previewImages: [
+      "assets/images/mediconnect_landing.png",
+      "assets/images/mediconnect_register.png",
+      "assets/images/mediconnect_patient.png",
+      "assets/images/mediconnect_doctor.png",
+      "assets/images/mediconnect_pharmacy.png",
+      "assets/images/mediconnect_forgot.png",
+      "assets/images/mediconnect_newpass.png",
+      "assets/images/mediconnect_admin.png",
+    ],
+    tags: [
+      "Symfony 6.4",
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "Twilio",
+      "FedaPay"
+    ],
+    description:
+      "Plateforme de téléconsultation médicale développée avec Symfony 6.4 : comptes patient, médecin et administrateur, prise de rendez-vous et consultations vidéo (Jitsi), paiements en ligne (FedaPay, CinetPay, Stripe), notifications SMS (Twilio), dossiers patients et suivi des consultations. Qualité : plus de 200 tests automatisés (39 classes PHPUnit), déploiement Docker.",
+  },
+
+  {
     id: "locatia",
     title: "Locatia - Plateforme de Gestion Locative (Bénin & Diaspora)",
     category: "Personnel",
@@ -472,58 +524,6 @@ const projects = [
       "Système web de centralisation et de suivi des courriers entrants/sortants destiné à optimiser les flux administratifs des institutions publiques. Authentification sécurisée, contrôle d'accès strict et gestion fine des rôles (EasyAdmin / Doctrine ORM), tableau de bord analytique avec graphiques en temps réel (Chart.js et requêtes AJAX).",
   },
 
-  {
-    id: "fincore",
-    title: "FinCore - API Core Banking & Mobile Money",
-    category: "Personnel",
-    type: "personal",
-    imgSrc: "assets/images/fincore_swagger.png",
-    previewImages: [
-      "assets/images/fincore_swagger.png",
-      "assets/images/fincore_endpoints.png",
-    ],
-    githubUrl: getRepo("FinCore-API"),
-    tags: [
-      "Java 25",
-      "Spring Boot 4",
-      "Spring Security",
-      "PostgreSQL",
-      "JWT",
-      "Docker",
-      "JUnit 5"
-    ],
-    description:
-      "API REST de core banking et Mobile Money développée avec Java 25 et Spring Boot 4. Authentification JWT et rôles métier (client, caissier, admin, auditeur), grand livre en partie double, comptes multi-devises, détection AML, pattern Outbox pour la publication d'événements et génération de relevés PDF signés (SHA-256). Architecture modulaire (identity, customer, account, ledger, payment, compliance, notification, statement). Qualité : plus de 130 tests JUnit 5 et Testcontainers, migrations Flyway, spécification OpenAPI, conteneurs Docker et CI GitHub Actions.",
-  },
-
-  {
-    id: "mediconnect",
-    title: "MediConnect - Plateforme de Téléconsultation Médicale",
-    category: "Personnel",
-    type: "personal",
-    imgSrc: "assets/images/mediconnect_landing.png",
-    previewImages: [
-      "assets/images/mediconnect_landing.png",
-      "assets/images/mediconnect_register.png",
-      "assets/images/mediconnect_patient.png",
-      "assets/images/mediconnect_doctor.png",
-      "assets/images/mediconnect_pharmacy.png",
-      "assets/images/mediconnect_forgot.png",
-      "assets/images/mediconnect_newpass.png",
-      "assets/images/mediconnect_admin.png",
-    ],
-    tags: [
-      "Symfony 6.4",
-      "PHP",
-      "MySQL",
-      "JavaScript",
-      "Twilio",
-      "FedaPay"
-    ],
-    description:
-      "Plateforme de téléconsultation médicale développée avec Symfony 6.4 : comptes patient, médecin et administrateur, prise de rendez-vous et consultations vidéo (Jitsi), paiements en ligne (FedaPay, CinetPay, Stripe), notifications SMS (Twilio), dossiers patients et suivi des consultations. Qualité : plus de 200 tests automatisés (39 classes PHPUnit), déploiement Docker.",
-  },
-
   // {
   //   id: "portfolio",
   //   title: "Portfolio Personnel",
@@ -597,3 +597,56 @@ const aboutInfo = {
     },
   ],
 };
+
+// ── Témoignages (page Témoignages) ───────────────────────────────────────
+// Témoignages "codés" : modifiez / ajoutez des entrées ici pour qu'elles
+// soient visibles par TOUS les visiteurs du site.
+// Les témoignages soumis via le formulaire sont, eux, enregistrés dans le
+// localStorage du navigateur du visiteur (pas de serveur côté backend).
+const defaultTestimonials = [
+  {
+    id: "tm-seed-1",
+    firstname: "Sylvain",
+    lastname: "KPADONOU",
+    role: "Chef de projet SI — COSIT Bénin",
+    email: "",
+    date: "2025-11-18",
+    text: "Winceslas a une vraie rigueur de développeur senior. Sur nos ERP ministériels, il livre des modules robustes (stocks, marchés publics, RH), documente son travail et forme les utilisateurs jusqu'à l'appropriation complète. Un collaborateur de confiance.",
+  },
+  {
+    id: "tm-seed-2",
+    firstname: "Mireille",
+    lastname: "AHOUANDJINOU",
+    role: "Responsable RH — COSIT Bénin",
+    email: "",
+    date: "2025-09-30",
+    text: "Professionnelle, disponible et pédagogue. Winceslas a su former nos équipes sur les nouveaux modules sans jamais perdre son calme. Sa capacité à traduire un besoin métier en fonctionnalité concrète est remarquable.",
+  },
+  {
+    id: "tm-seed-3",
+    firstname: "Jean-Baptiste",
+    lastname: "OGOUMARI",
+    role: "Master en informatique — INSPEI",
+    email: "",
+    date: "2025-07-12",
+    text: "Mentor exceptionnel pendant mon stage de fin d'études. Il m'a accompagné sur Symfony et l'architecture d'une API REST, avec beaucoup d'exigence et de bienveillance. Grâce à lui, j'ai décroché mon premier poste.",
+  },
+  {
+    id: "tm-seed-4",
+    firstname: "Fatoumata",
+    lastname: "BARRY",
+    role: "Fondatrice d'agence immobilière — Locatia",
+    email: "",
+    date: "2025-05-22",
+    text: "Winceslas a développé notre plateforme de gestion locative de A à Z : interface claire, reçus PDF avec QR code, signatures électroniques. Livraison dans les délais et support réactif après le lancement. Je recommande.",
+  },
+  {
+    id: "tm-seed-5",
+    firstname: "Prince",
+    lastname: "HOUESSOU",
+    role: "Développeur junior — collègue d'équipe",
+    email: "",
+    date: "2025-03-08",
+    text: "Toujours prêt à partager ses connaissances (Laravel, Symfony, Git, bonnes pratiques). En code review, ses retours sont précis et constructifs. Travailler à ses côtés fait monter en compétence.",
+  },
+];

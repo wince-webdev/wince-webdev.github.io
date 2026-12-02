@@ -148,6 +148,9 @@
             <li class="navbar-item">
               <button class="navbar-link" data-nav-link data-nav-key="contact" data-i18n="nav.contact">Contact</button>
             </li>
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link data-nav-key="testimonials" data-i18n="nav.testimonials">Témoignages</button>
+            </li>
             <li class="navbar-item navbar-lang-item">
               <div class="nav-controls">
                 <div class="language-switch" aria-label="Choisir la langue">
@@ -181,7 +184,7 @@
               En parallèle, je développe des projets personnels concrets : en <strong>Laravel 12</strong>, <strong>Locatia</strong> : plateforme multi-tenant de gestion locative (React 19, PostgreSQL, reçus PDF vérifiables par QR, signature électronique) destinée aux propriétaires de la diaspora et aux agences immobilières, et <strong>ExpenseFlow</strong> : application de gestion financière avec API REST Sanctum et permissions Spatie ; en <strong>Java 25 / Spring Boot 4</strong>, <strong>FinCore</strong> : API core banking (grand livre en partie double, JWT, multi-devises, conformité AML, 130+ tests JUnit 5) ; et en <strong>Symfony 6.4</strong>, <strong>MediConnect</strong> : plateforme de téléconsultation médicale (rendez-vous vidéo, paiements en ligne, notifications SMS, 200+ tests PHPUnit).
             </p>
             <p>
-              Au-delà du code, je suis <strong>maître de stage et mentor</strong> pour les étudiants des écoles INSPEI, IFRI, UCAO, Faucon que j'accompagne dans leurs projets de soutenance et de stage académique.
+              Au-delà du code, je suis <strong>maître de stage et mentor</strong> pour les étudiants des écoles INSPEI, UCAO, Faucon que j'accompagne dans leurs projets de soutenance et de stage académique.
               Disponible <strong>immédiatement pour de nouvelles opportunités</strong>, en <strong>full-remote à l'international (GMT+1)</strong> ou sur site.
             </p>
             <p>
@@ -464,6 +467,111 @@
           </footer>
         </article>
 
+        <!-- ═══ TÉMOIGNAGES ═══ -->
+        <article class="testimonials-page" data-page="témoignages" data-page-key="testimonials">
+          <header>
+            <h2 class="h2 article-title">Témoignages</h2>
+          </header>
+
+          <p class="tm-intro" data-i18n="testimonials.intro">
+            Collègues, collaborateurs, clients ou étudiants : partagez votre expérience de travail avec moi.
+            Votre témoignage s'affichera immédiatement sur cette page.
+          </p>
+
+          <!-- 5 derniers témoignages -->
+          <section class="tm-section">
+            <div class="tm-heading">
+              <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+              <h3 class="h3" data-i18n="testimonials.latest">Les 5 derniers témoignages</h3>
+            </div>
+            <ul class="tm-list" data-testimonials-list></ul>
+          </section>
+
+          <!-- Formulaire de témoignage -->
+          <section class="tm-section tm-form-section">
+            <div class="tm-heading">
+              <ion-icon name="create-outline"></ion-icon>
+              <h3 class="h3" data-i18n="testimonials.formTitle">Laisser un témoignage</h3>
+            </div>
+            <p class="tm-note" data-i18n="testimonials.emailNote">
+              Votre e-mail reste privé : il sert uniquement à vous recontacter et n'est jamais affiché publiquement.
+            </p>
+
+            <div id="tm-form">
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="tm-firstname"
+                  class="form-input"
+                  placeholder="Prénom"
+                  aria-label="Prénom"
+                  required
+                />
+                <input
+                  type="text"
+                  id="tm-lastname"
+                  class="form-input"
+                  placeholder="Nom"
+                  aria-label="Nom"
+                  required
+                />
+              </div>
+
+              <input
+                type="text"
+                id="tm-role"
+                class="form-input"
+                placeholder="Fonction / Rôle"
+                aria-label="Fonction ou rôle"
+                required
+                style="width:100%; margin-bottom:25px;"
+              />
+
+              <input
+                type="email"
+                id="tm-email"
+                class="form-input"
+                placeholder="E-mail (optionnel)"
+                aria-label="E-mail (optionnel)"
+                style="width:100%; margin-bottom:25px;"
+              />
+
+              <textarea
+                id="tm-text"
+                class="form-input"
+                placeholder="Votre témoignage…"
+                aria-label="Votre témoignage"
+                required
+              ></textarea>
+
+              <div id="tm-success" style="display:none;background:rgba(100,200,100,0.12);border:1px solid #4caf50;border-radius:10px;padding:14px 18px;margin-bottom:16px;color:#7ec87e;font-size:14px;" data-i18n="testimonials.success">
+                ✅ Merci ! Votre témoignage a été publié.
+              </div>
+              <div id="tm-error" style="display:none;background:rgba(200,80,80,0.12);border:1px solid #e57373;border-radius:10px;padding:14px 18px;margin-bottom:16px;color:#e57373;font-size:14px;" data-i18n="testimonials.error">
+                ⚠️ Veuillez remplir votre prénom, nom, fonction et témoignage.
+              </div>
+
+              <button class="form-btn" type="button" id="tm-submit">
+                <ion-icon name="paper-plane-outline"></ion-icon>
+                <span data-i18n="testimonials.submit">Publier le témoignage</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Footer -->
+          <footer class="page-footer">
+            <div class="footer-inner">
+              <img src="./assets/images/logo.svg" alt="WINCE WEBDEV" class="footer-logo" />
+              <p class="footer-copy">© <span class="footer-year"></span> Winceslas ADJIHANOU · Tous droits réservés</p>
+              <div class="footer-links">
+                <a href="https://github.com/wince-webdev" target="_blank" rel="noopener" title="GitHub"><ion-icon name="logo-github"></ion-icon></a>
+                <a href="https://www.linkedin.com/in/winceslas-adjihanou-5a1159273" target="_blank" rel="noopener" title="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+                <a href="https://wa.me/2290198134199?text=Bonjour%20Winceslas%20!%20Je%20vous%20contacte%20depuis%20votre%20portfolio.%20Je%20souhaite%20échanger%20avec%20vous." target="_blank" rel="noopener" title="WhatsApp" class="footer-whatsapp"><ion-icon name="logo-whatsapp"></ion-icon></a>
+              </div>
+            </div>
+          </footer>
+        </article>
+
       </div><!-- /main-content -->
     </main>
 
@@ -471,6 +579,7 @@
     <script src="./assets/js/data.js"></script>
     <script src="./assets/js/script.js"></script>
     <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/testimonials.js"></script>
 
     <!-- Ionicons -->
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>

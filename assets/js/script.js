@@ -25,6 +25,27 @@ if (form && formBtn) {
   refreshFormButton();
 }
 
+// ── Navbar fixe : hauteur dynamique (--navbar-h) ───────────────────────
+// La navbar reste fixée en haut ; on mesure sa hauteur réelle (elle peut
+// changer selon la langue, le redimensionnement ou le wrap des liens)
+// pour que le contenu ne passe jamais dessous.
+(function () {
+  const navbarEl = document.querySelector(".navbar");
+  if (!navbarEl) return;
+
+  const syncNavbarHeight = () => {
+    document.body.style.setProperty("--navbar-h", navbarEl.offsetHeight + "px");
+  };
+
+  syncNavbarHeight();
+  window.addEventListener("load", syncNavbarHeight);
+  window.addEventListener("resize", syncNavbarHeight);
+
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(syncNavbarHeight).observe(navbarEl);
+  }
+})();
+
 // ── Navigation entre pages ─────────────────────────────────────────────
 const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages           = document.querySelectorAll("[data-page]");

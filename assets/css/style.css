@@ -140,7 +140,7 @@ html {
 
 body {
   background: var(--smoky-black);
-  padding-top: 60px; /* espace pour la navbar fixe en haut sur mobile */
+  padding-top: var(--navbar-h, 60px); /* espace pour la navbar fixe en haut (hauteur mesurée en JS) */
 }
 
 /*-----------------------------------*\
@@ -1840,25 +1840,23 @@ textarea.form-input::-webkit-resizer {
    */
 
   body {
-    padding-top: 0; /* sur desktop la navbar est dans le layout, pas fixe */
+    padding-top: var(--navbar-h, 60px); /* navbar fixe en haut sur toutes les tailles */
   }
 
   .navbar {
-    position: absolute;
+    position: fixed;
     bottom: auto;
-    top: 12px;
-    left: auto;
-    right: 12px;
-    width: max-content;
-    border-radius: 999px;
-    padding: 6px;
-    border: 1px solid hsla(0, 0%, 100%, 0.1);
-    box-shadow: 0 12px 36px hsla(0, 0%, 0%, 0.4);
+    top: 0;
+    left: 0;
+    right: auto;
+    width: 100%;
+    border-radius: 0 0 16px 16px;
+    padding: 0;
   }
 
   .navbar-list {
     gap: 4px;
-    padding: 0;
+    padding: 0 10px;
   }
 
   .navbar-link {
@@ -1982,10 +1980,10 @@ textarea.form-input::-webkit-resizer {
 
   .sidebar {
     position: sticky;
-    top: 60px;
+    top: var(--navbar-h, 60px);
     align-self: flex-start;
     height: auto;
-    max-height: calc(100vh - 80px);
+    max-height: calc(100vh - var(--navbar-h, 60px) - 20px);
     overflow-y: auto;
     margin-bottom: 0;
     padding-top: 60px;
